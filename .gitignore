@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# MMEngine / MMYOLO
+work_dirs/
+logs/
+*.pyc
+.pytest_cache/
+.mmyolo_cache/
+tensorboard_log/
+
+# Training outputs
+eval_*/
+eval_pretrained_workdir/
+*.pth  # Keep if you want to exclude checkpoints
+!pretrained_models/*.pth  # But keep pretrained models
+
+# Data
+data/coco/
+data/mp3d_coco_yoloworld/images/
+# Keep annotations if needed
+# data/mp3d_coco_yoloworld/val/annotations/
+# data/mp3d_coco_yoloworld/train/annotations/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.log
